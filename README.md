@@ -1,2 +1,2 @@
-# Live_Web
-This repository contain code about web development, html, css and java script.
+# Aurelle — Hand / Watch Try-On
+Hand-only virtual watch try-on (no face tracking). Camera only.
